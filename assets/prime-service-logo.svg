@@ -1,19 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 350" role="img" aria-labelledby="title desc">
-<title id="title">Prime Service Piscinas</title><desc id="desc">Logotipo com sol amarelo, letras PS azul-marinho e ondas turquesa.</desc>
+<title id="title">Prime Service Piscinas</title>
+<desc id="desc">Sol amarelo com contorno laranja, letras P e S azul-marinho e quatro ondas turquesa.</desc>
 <defs>
- <path id="topArc" d="M48 166 A162 162 0 0 1 372 166"/>
+ <path id="topArc" d="M43 168 A167 167 0 0 1 377 168"/>
  <clipPath id="sunClip"><path d="M55 184 A155 155 0 0 1 365 184 Z"/></clipPath>
 </defs>
-<rect width="420" height="350" fill="#fff"/>
-<text font-family="Arial,sans-serif" font-size="25" letter-spacing="7" fill="#111" text-anchor="middle"><textPath href="#topArc" startOffset="50%">PRIME SERVICE PISCINAS</textPath></text>
-<path d="M55 185 A155 155 0 0 1 365 185 Z" fill="#ffd21a" stroke="#e84c26" stroke-width="7" stroke-linejoin="round"/>
-<path d="M55 185H365" stroke="#e84c26" stroke-width="7"/>
-<g fill="none" stroke="#18c5c3" stroke-width="12" stroke-linecap="round">
- <path d="M65 224 Q105 209 145 224 T225 224 T305 224 T365 224"/>
- <path d="M72 250 Q112 235 152 250 T232 250 T312 250 T358 250"/>
- <path d="M82 276 Q122 261 162 276 T242 276 T322 276 T350 276"/>
- <path d="M112 301 Q152 286 192 301 T272 301 T335 301"/>
+<text font-family="Arial,sans-serif" font-size="24" font-weight="500" letter-spacing="6.4" fill="#111" text-anchor="middle">
+ <textPath href="#topArc" startOffset="50%">PRIME SERVICE PISCINAS</textPath>
+</text>
+<path d="M55 184 A155 155 0 0 1 365 184 Z" fill="#ffd21a" stroke="#ed4b20" stroke-width="7" stroke-linejoin="round"/>
+<path d="M55 184H365" stroke="#ed4b20" stroke-width="7"/>
+<g fill="none" stroke="#13c6c5" stroke-width="12" stroke-linecap="round">
+ <path d="M64 224 Q104 210 144 224 T224 224 T304 224 T365 224"/>
+ <path d="M72 250 Q112 236 152 250 T232 250 T312 250 T358 250"/>
+ <path d="M82 276 Q122 262 162 276 T242 276 T322 276 T350 276"/>
+ <path d="M112 302 Q152 288 192 302 T272 302 T335 302"/>
 </g>
-<text x="132" y="208" font-family="Georgia,serif" font-size="154" fill="#071d43" stroke="#071d43" stroke-width="1">P</text>
-<text x="208" y="268" font-family="Georgia,serif" font-size="151" fill="#071d43" stroke="#071d43" stroke-width="1">S</text>
+<text x="126" y="211" font-family="Georgia,'Times New Roman',serif" font-size="158" font-weight="400" fill="#071d43" stroke="#fff" stroke-width="2.5" paint-order="stroke fill">P</text>
+<text x="205" y="274" font-family="Georgia,'Times New Roman',serif" font-size="157" font-weight="400" fill="#071d43" stroke="#fff" stroke-width="2.5" paint-order="stroke fill">S</text>
 </svg>
