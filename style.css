@@ -222,3 +222,9 @@ header.heroHeader{height:92px;padding:10px clamp(22px,4vw,60px);gap:18px}
  .heroText p{font-size:16px;line-height:1.4}
  .heroText .gold{font-size:15px;padding:14px 18px}
 }
+
+/* Cabeçalho sem imagem de logo: evita referência a arquivo removido */
+.heroHeader .brandTextOnly{display:flex;align-items:center;width:auto;min-width:220px;height:auto;color:#fff;text-decoration:none;font-size:25px;font-weight:900;letter-spacing:.3px;line-height:1.05}
+.heroHeader .brandTextOnly span{display:block}
+.heroHeader .brandTextOnly small{display:block;margin-top:6px;color:#f5bd00;font-size:14px;letter-spacing:6px}
+@media(max-width:760px){.heroHeader .brandTextOnly{min-width:0;width:auto;font-size:17px}.heroHeader .brandTextOnly small{font-size:10px;letter-spacing:4px}}
