@@ -4,7 +4,7 @@
 header{height:80px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 22px #071d4310}
 .brand{display:flex;align-items:center;gap:10px;color:var(--navy);font:800 13px Manrope;letter-spacing:1px}.brand b{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--blue)}.brand small{display:block;color:var(--blue);font:600 10px 'DM Sans';letter-spacing:4px;margin-top:3px}
 nav{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600}nav a:hover{color:var(--blue)}.navbtn{background:var(--navy);color:white;padding:13px 18px}#menu{display:none}
-.hero{min-height:640px;position:relative;display:flex;align-items:center;color:white;background:url('https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=2000&q=90') center/cover}
+.hero{min-height:640px;position:relative;display:flex;align-items:center;color:white;background:url('https://stan.com.br/data/uploads/O1ygeAXfo4dW9NoA_33af38d3e5bad502827a4008517c776e.jpg') center/cover}
 .shade{position:absolute;inset:0;background:linear-gradient(90deg,#061a3bed,#071d43b5 52%,#071d4325)}.heroText{position:relative;margin-left:10%;max-width:680px;padding:90px 24px}.eyebrow{font-size:10px;letter-spacing:2.2px;font-weight:700;color:#f5bd3e}.blue{color:var(--blue)}
 h1,h2,h3{font-family:Manrope}h1{font-size:clamp(42px,6vw,70px);line-height:1.08;letter-spacing:-2px;margin:22px 0}h1 em,h2 em{font-style:normal;color:var(--gold)}.heroText p{max-width:530px;color:#e0eafa;line-height:1.8}
 .gold,.outline,.bluebtn,.lightbtn{display:inline-block;padding:16px 22px;font-size:12px;font-weight:700;margin-top:20px}.gold{background:var(--gold);color:var(--navy)}.heroNote{position:absolute;bottom:28px;right:8%;font-size:11px}
@@ -52,3 +52,10 @@ footer{background:#061832;color:#dce6f1;text-align:center;padding:48px 8% 28px}f
 }
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){header{height:70px;padding:0 6%}#menu{display:block;border:0;background:none;color:var(--navy);font-size:24px}nav{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:22px 7%;flex-direction:column;align-items:stretch;gap:20px}nav.open{display:flex}.navbtn{text-align:center}.hero{min-height:570px}.heroText{margin:0;padding:70px 7%}.heroText p{font-size:14px}.heroNote{right:7%;font-size:9px}.intro,.feature,.guardian{grid-template-columns:1fr}.intro{padding:70px 7%;gap:0}.services,.blog{padding:70px 7%}.heading{display:block}.heading>p{margin-top:12px}.cards{grid-template-columns:1fr 1fr;gap:10px}.cards article{padding:20px 14px;min-height:220px}.cards h3{font-size:15px}.featureImg,.guardianImg{min-height:250px}.featureText,.guardianText{padding:50px 8%}.posts{grid-template-columns:1fr}.posts img{height:220px}.contact{padding:70px 7%}.bluebtn,.lightbtn{display:block}.footerLinks{flex-wrap:wrap;gap:15px}.guardianText{order:1}.guardianImg{order:0}}
+
+/* Destaque reforçado para mouse e toque */
+.cards article,.posts article{position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;}
+.cards article::after,.posts article::after{content:"";position:absolute;left:0;bottom:0;width:0;height:4px;background:#f5a900;transition:width .35s ease;z-index:2;}
+.cards article:hover,.posts article:hover{transform:translateY(-7px);box-shadow:0 16px 34px rgba(7,29,67,.2);border-color:#f5a900;}
+.cards article:hover::after,.posts article:hover::after{width:100%;}
+@media(hover:none){.cards article:active,.posts article:active{transform:translateY(-3px);box-shadow:0 12px 26px rgba(7,29,67,.18);border-color:#f5a900}.cards article:active::after,.posts article:active::after{width:100%}}
