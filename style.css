@@ -59,3 +59,17 @@ footer{background:#061832;color:#dce6f1;text-align:center;padding:48px 8% 28px}f
 .cards article:hover,.posts article:hover{transform:translateY(-7px);box-shadow:0 16px 34px rgba(7,29,67,.2);border-color:#f5a900;}
 .cards article:hover::after,.posts article:hover::after{width:100%;}
 @media(hover:none){.cards article:active,.posts article:active{transform:translateY(-3px);box-shadow:0 12px 26px rgba(7,29,67,.18);border-color:#f5a900}.cards article:active::after,.posts article:active::after{width:100%}}
+
+/* Hero cinematográfico: imagem com zoom suave e texto animado */
+.hero{isolation:isolate;overflow:hidden;background:none!important}
+.hero::before{content:"";position:absolute;inset:-3%;z-index:0;background-image:url("https://sgw.cosil.com.br/storage/inc_thumb3.php?arquivo=galeria%2F1%2F47%2F20151126164502_5657532e1ee67.jpg");background-size:cover;background-position:center;transform:scale(1);animation:heroSlowZoom 18s ease-in-out infinite alternate;will-change:transform}
+.hero .shade{z-index:1}
+.hero .heroText,.hero .heroNote{z-index:2}
+.hero .eyebrow{display:inline-block;animation:heroTextIn .9s .1s both}
+.hero h1{animation:heroTextIn 1s .25s both}
+.heroText p{animation:heroTextIn 1s .45s both}
+.heroText .gold{animation:heroTextIn 1s .65s both}
+.heroNote{animation:heroTextIn 1s .8s both}
+@keyframes heroSlowZoom{from{transform:scale(1)}to{transform:scale(1.13)}}
+@keyframes heroTextIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.hero::before,.hero .eyebrow,.hero h1,.heroText p,.heroText .gold,.heroNote{animation:none}}
