@@ -281,3 +281,10 @@ header.heroHeader{height:92px;padding:10px clamp(22px,4vw,60px);gap:18px}
 .heroDot{cursor:pointer}
 .heroArrow:focus-visible,.heroDot:focus-visible{outline:3px solid #ffc400;outline-offset:3px}
 @media(max-width:760px){.heroCarouselControls{bottom:23px;right:6%}.hero::before{background-position:58% center}}
+
+/* Correção definitiva: o carrossel troca o fundo da própria seção */
+.hero{background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important}
+.hero::before{content:none!important;display:none!important;background:none!important;animation:none!important}
+.shade{position:absolute;inset:0;z-index:1;pointer-events:none}
+.heroText{position:relative;z-index:2}
+.heroCarouselControls{z-index:8}
