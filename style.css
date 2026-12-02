@@ -234,3 +234,42 @@ header.heroHeader{height:92px;padding:10px clamp(22px,4vw,60px);gap:18px}
 .whatsappFloat:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.3)}
 .whatsappFloat svg{width:29px;height:29px;flex:0 0 29px}
 @media(max-width:600px){.whatsappFloat{right:15px;bottom:15px;padding:13px;border-radius:50%;width:56px;height:56px;justify-content:center}.whatsappFloat span{display:none}.whatsappFloat svg{width:30px;height:30px}}
+
+
+/* Carrossel principal visível: setas e indicadores */
+.heroCarouselControls{
+  display:flex!important;
+  align-items:center;
+  gap:13px;
+  position:absolute;
+  z-index:5;
+  right:5%;
+  bottom:38px;
+}
+.heroArrow{
+  display:grid;
+  place-items:center;
+  width:42px;
+  height:42px;
+  border:1px solid rgba(255,255,255,.75);
+  border-radius:50%;
+  background:rgba(7,29,67,.72);
+  color:#fff;
+  font-size:30px;
+  line-height:1;
+  cursor:pointer;
+}
+.heroArrow:hover{background:#ffc400;color:#071d43}
+.heroDots{display:flex;align-items:center;gap:8px}
+.heroDot{
+  display:block;
+  width:9px;height:9px;padding:0;
+  border:1px solid #fff;border-radius:50%;
+  background:rgba(255,255,255,.45);cursor:pointer
+}
+.heroDot.active{width:25px;border-radius:8px;background:#ffc400;border-color:#ffc400}
+@media(max-width:650px){
+  .heroCarouselControls{right:6%;bottom:25px;gap:9px}
+  .heroArrow{width:36px;height:36px}
+  .heroNote{bottom:70px;left:7%;right:auto}
+}
