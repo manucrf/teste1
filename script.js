@@ -27,20 +27,19 @@ let heroIndex=0;
 let autoPlay;
 function showHeroSlide(index){
   heroIndex=(index+heroSlides.length)%heroSlides.length;
-  hero.style.setProperty("--hero-image",`url("${heroSlides[heroIndex]}")`);
+  hero.style.setProperty("background-image",`linear-gradient(90deg,rgba(3,22,51,.88) 0%,rgba(3,22,51,.65) 38%,rgba(3,22,51,.10) 100%), url("${heroSlides[heroIndex]}")`,"important");
   heroDots.forEach((dot,i)=>dot.classList.toggle("active",i===heroIndex));
 }
 function startAutoPlay(){
   clearInterval(autoPlay);
-  autoPlay=setInterval(()=>showHeroSlide(heroIndex+1),5500);
+  autoPlay=setInterval(()=>showHeroSlide(heroIndex+1),4000);
 }
 prev.addEventListener("click",()=>{showHeroSlide(heroIndex-1);startAutoPlay();});
 next.addEventListener("click",()=>{showHeroSlide(heroIndex+1);startAutoPlay();});
 heroDots.forEach(dot=>dot.addEventListener("click",()=>{
   showHeroSlide(Number(dot.dataset.slide));startAutoPlay();
 }));
-hero.addEventListener("mouseenter",()=>clearInterval(autoPlay));
-hero.addEventListener("mouseleave",startAutoPlay);
+
 let touchStartX=0;
 hero.addEventListener("touchstart",event=>{touchStartX=event.changedTouches[0].clientX;},{passive:true});
 hero.addEventListener("touchend",event=>{
