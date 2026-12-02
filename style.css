@@ -273,3 +273,11 @@ header.heroHeader{height:92px;padding:10px clamp(22px,4vw,60px);gap:18px}
   .heroArrow{width:36px;height:36px}
   .heroNote{bottom:70px;left:7%;right:auto}
 }
+
+/* Ajustes finais do carrossel do banner */
+.heroCarouselControls{display:flex!important;z-index:8}
+.hero{background-color:#071d43}
+.hero::before{background-image:var(--hero-image);background-size:cover;background-position:center center;transition:background-image .45s ease}
+.heroDot{cursor:pointer}
+.heroArrow:focus-visible,.heroDot:focus-visible{outline:3px solid #ffc400;outline-offset:3px}
+@media(max-width:760px){.heroCarouselControls{bottom:23px;right:6%}.hero::before{background-position:58% center}}
